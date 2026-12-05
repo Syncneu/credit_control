@@ -1,1 +1,1 @@
-bench --site frontend install-app credit_control
+Credit Control

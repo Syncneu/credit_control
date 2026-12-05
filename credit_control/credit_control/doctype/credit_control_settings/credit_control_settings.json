@@ -1,0 +1,52 @@
+{
+  "doctype": "DocType",
+  "name": "Credit Control Settings",
+  "module": "Credit Control",
+  "issingle": 1,
+  "custom": 0,
+  "field_order": [
+    "good_min_on_time_pct",
+    "good_max_delay_days",
+    "watch_min_on_time_pct",
+    "watch_max_delay_days"
+  ],
+  "fields": [
+    {
+      "fieldname": "good_min_on_time_pct",
+      "fieldtype": "Percent",
+      "label": "Good Min On-Time (%)",
+      "default": "90"
+    },
+    {
+      "fieldname": "good_max_delay_days",
+      "fieldtype": "Int",
+      "label": "Good Max Avg Delay (Days)",
+      "default": "7"
+    },
+    {
+      "fieldname": "watch_min_on_time_pct",
+      "fieldtype": "Percent",
+      "label": "Watch Min On-Time (%)",
+      "default": "70"
+    },
+    {
+      "fieldname": "watch_max_delay_days",
+      "fieldtype": "Int",
+      "label": "Watch Max Avg Delay (Days)",
+      "default": "15"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1
+    },
+    {
+      "role": "Credit Approver",
+      "read": 1,
+      "write": 1
+    }
+  ]
+}

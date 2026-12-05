@@ -1,0 +1,23 @@
+{
+  "doctype": "Report",
+  "name": "Customer Credit Exposure",
+  "report_name": "Customer Credit Exposure",
+  "ref_doctype": "Customer",
+  "report_type": "Script Report",
+  "module": "Credit Control",
+  "is_standard": "Yes",
+  "roles": [
+    {
+      "role": "System Manager"
+    },
+    {
+      "role": "Sales Manager"
+    },
+    {
+      "role": "Sales User"
+    },
+    {
+      "role": "Credit Approver"
+    }
+  ]
+}

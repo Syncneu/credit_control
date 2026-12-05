@@ -1,0 +1,59 @@
+{
+  "doctype": "DocType",
+  "name": "Credit Tier",
+  "module": "Credit Control",
+  "naming_rule": "By fieldname",
+  "autoname": "field:tier_name",
+  "custom": 0,
+  "field_order": [
+    "tier_name",
+    "credit_limit",
+    "payment_terms"
+  ],
+  "fields": [
+    {
+      "fieldname": "tier_name",
+      "fieldtype": "Data",
+      "label": "Tier Name",
+      "reqd": 1,
+      "unique": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "credit_limit",
+      "fieldtype": "Currency",
+      "label": "Credit Limit",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "payment_terms",
+      "fieldtype": "Int",
+      "label": "Payment Terms (Days)",
+      "reqd": 1,
+      "in_list_view": 1
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1
+    },
+    {
+      "role": "Sales User",
+      "read": 1
+    },
+    {
+      "role": "Sales Manager",
+      "read": 1
+    },
+    {
+      "role": "Credit Approver",
+      "read": 1,
+      "write": 1
+    }
+  ]
+}
