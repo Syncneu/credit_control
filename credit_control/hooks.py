@@ -5,6 +5,13 @@ app_description = "Custom Credit Control app for ERPNext v15"
 app_email = "syncneu@gmail.com"
 app_license = "mit"
 
+app_include_css = "/assets/credit_control/css/credit_control.css"
+
+doctype_js = {
+    "Sales Order": "public/js/sales_order.js",
+    "Customer": "public/js/customer.js",
+}
+
 doc_events = {
     "Sales Order": {
         "validate": "credit_control.events.sales_order.validate_sales_order",
@@ -12,17 +19,11 @@ doc_events = {
     }
 }
 
-doctype_js = {
-    "Sales Order": "public/js/sales_order.js"
-}
-
 fixtures = [
     {"dt": "Role", "filters": [["name", "=", "Credit Approver"]]},
     {"dt": "Custom Field", "filters": [["module", "=", "Credit Control"]]},
     {"dt": "Workflow", "filters": [["document_type", "=", "Sales Order"]]},
     {"dt": "Workflow State"},
-    {"dt": "Workflow Action Master",
-    {"dt": "Workspace", "filters": [["name", "=", "Credit Control"]]}},
+    {"dt": "Workflow Action Master"},
+    {"dt": "Workspace", "filters": [["name", "=", "Credit Control"]]},
 ]
-
-app_include_css = "/assets/credit_control/css/credit_control.css"
