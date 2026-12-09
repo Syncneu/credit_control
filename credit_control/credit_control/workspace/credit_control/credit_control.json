@@ -1,7 +1,7 @@
 {
  "charts": [],
- "content": "[{\"id\": \"hdr1\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Credit Control</b></span>\", \"col\": 12}}, {\"id\": \"sc1\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Customer Credit Exposure\", \"col\": 4}}, {\"id\": \"sc2\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Credit Tier\", \"col\": 4}}, {\"id\": \"sc3\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Credit Control Settings\", \"col\": 4}}, {\"id\": \"sc4\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Sales Order\", \"col\": 4}}, {\"id\": \"sc5\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Customer\", \"col\": 4}}]",
- "creation": "2026-12-05 17:31:13.631007",
+ "content": "[{\"id\": \"h_kpi\", \"type\": \"header\", \"data\": {\"text\": \"<span class='h4'><b>Live Credit Overview</b></span>\", \"col\": 12}}, {\"id\": \"nc1\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Pending Credit Approvals\", \"col\": 3}}, {\"id\": \"nc2\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Open Receivables Invoices\", \"col\": 3}}, {\"id\": \"nc3\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Tiered Customers\", \"col\": 3}}, {\"id\": \"nc4\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Active Credit Tiers\", \"col\": 3}}, {\"id\": \"sp1\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"h_act\", \"type\": \"header\", \"data\": {\"text\": \"<span class='h4'><b>Quick Actions</b></span>\", \"col\": 12}}, {\"id\": \"sc1\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Pending Approvals\", \"col\": 4}}, {\"id\": \"sc2\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Customer Credit Exposure\", \"col\": 4}}, {\"id\": \"sc3\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"New Sales Order\", \"col\": 4}}, {\"id\": \"sp2\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"cd1\", \"type\": \"card\", \"data\": {\"card_name\": \"Masters & Configuration\", \"col\": 6}}, {\"id\": \"cd2\", \"type\": \"card\", \"data\": {\"card_name\": \"Reports & Transactions\", \"col\": 6}}]",
+ "creation": "2026-12-09 11:45:24.813322",
  "custom_blocks": [],
  "docstatus": 0,
  "doctype": "Workspace",
@@ -11,18 +11,123 @@
  "indicator_color": "green",
  "is_hidden": 0,
  "label": "Credit Control",
- "links": [],
- "modified": "2026-12-05 17:31:13.631007",
+ "links": [
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Masters & Configuration",
+   "link_count": 0,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Credit Tier",
+   "link_count": 0,
+   "link_to": "Credit Tier",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Customer",
+   "link_count": 0,
+   "link_to": "Customer",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Credit Control Settings",
+   "link_count": 0,
+   "link_to": "Credit Control Settings",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Reports & Transactions",
+   "link_count": 0,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Customer Credit Exposure Report",
+   "link_count": 0,
+   "link_to": "Customer Credit Exposure",
+   "link_type": "Report",
+   "onboard": 0,
+   "report_ref_doctype": "Customer",
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Sales Order",
+   "link_count": 0,
+   "link_to": "Sales Order",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Sales Invoice",
+   "link_count": 0,
+   "link_to": "Sales Invoice",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-12-09 11:45:24.813322",
  "modified_by": "Administrator",
  "module": "Credit Control",
  "name": "Credit Control",
- "number_cards": [],
+ "number_cards": [
+  {
+   "label": "Pending Credit Approvals",
+   "number_card_name": "Pending Credit Approvals"
+  },
+  {
+   "label": "Open Receivables Invoices",
+   "number_card_name": "Open Receivables Invoices"
+  },
+  {
+   "label": "Tiered Customers",
+   "number_card_name": "Tiered Customers"
+  },
+  {
+   "label": "Active Credit Tiers",
+   "number_card_name": "Active Credit Tiers"
+  }
+ ],
  "owner": "Administrator",
  "public": 1,
  "quick_lists": [],
  "roles": [],
  "sequence_id": 0.0,
  "shortcuts": [
+  {
+   "color": "Orange",
+   "doc_view": "List",
+   "label": "Pending Approvals",
+   "link_to": "Sales Order",
+   "stats_filter": "[[\"Sales Order\", \"workflow_state\", \"=\", \"Pending Credit Approval\", false]]",
+   "type": "DocType"
+  },
   {
    "color": "Blue",
    "doc_view": "",
@@ -32,31 +137,10 @@
    "type": "Report"
   },
   {
-   "color": "Green",
-   "doc_view": "",
-   "label": "Credit Tier",
-   "link_to": "Credit Tier",
-   "type": "DocType"
-  },
-  {
-   "color": "Orange",
-   "doc_view": "",
-   "label": "Credit Control Settings",
-   "link_to": "Credit Control Settings",
-   "type": "DocType"
-  },
-  {
    "color": "Purple",
-   "doc_view": "",
-   "label": "Sales Order",
+   "doc_view": "New",
+   "label": "New Sales Order",
    "link_to": "Sales Order",
-   "type": "DocType"
-  },
-  {
-   "color": "Cyan",
-   "doc_view": "",
-   "label": "Customer",
-   "link_to": "Customer",
    "type": "DocType"
   }
  ],

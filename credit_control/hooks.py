@@ -25,5 +25,6 @@ fixtures = [
     {"dt": "Workflow", "filters": [["document_type", "=", "Sales Order"]]},
     {"dt": "Workflow State"},
     {"dt": "Workflow Action Master"},
+    {"dt": "Number Card", "filters": [["module", "=", "Credit Control"]]},
     {"dt": "Workspace", "filters": [["name", "=", "Credit Control"]]},
 ]
